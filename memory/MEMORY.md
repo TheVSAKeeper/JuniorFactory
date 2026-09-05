@@ -1,0 +1,2 @@
+﻿- [Кодировка с BOM](encoding-bom.md) — файлы JuniorFactory хранить в UTF-8 с BOM, BOM не убирать
+- [Имя автора курса](author-name.md) — ведущий JuniorFactory это Грицина Максим (фамилия Грицина, не Грицын)
